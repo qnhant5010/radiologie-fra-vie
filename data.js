@@ -5,18 +5,13 @@
 const vocabularyTerms = [
     { category: 'Thorax', french: 'Épanchement pleural cloisonné', vietnamese: 'Tràn dịch màng phổi có vách ngăn', example: "Présence d'un épanchement pleural cloisonné de moyenne abondance." },
     { category: 'Thorax', french: 'Condensation alvéolaire', vietnamese: 'Đông đặc phế nang', example: 'Foyer de condensation alvéolaire du lobe inférieur droit.' },
-    { category: 'Thorax', french: 'Verre dépoli', vietnamese: 'Hình kính mờ', example: 'Plages en verre dépoli bilatérales à prédominance basale.' },
     { category: 'Thorax', french: 'Atélectasie passive', vietnamese: 'Xẹp phổi thụ động do chèn ép', example: "Atélectasie passive du parenchyme pulmonaire adjacent à l'épanchement." },
     { category: 'Abdomen', french: 'Coulée ganglionnaire rétropéritonéale', vietnamese: 'Chuỗi hạch sau phúc mạc', example: "Présence d'une coulée ganglionnaire latéro-aortique." },
     { category: 'Abdomen', french: 'Infiltration de la graisse', vietnamese: 'Thâm nhiễm mô mỡ', example: 'Infiltration de la graisse périlésionnelle.' },
-    { category: 'Abdomen', french: 'Lésion hypodense', vietnamese: 'Tổn thương giảm tỷ trọng', example: 'Formation hépatique hypodense après injection.' },
     { category: 'Rachis', french: 'Spondylodiscite infectieuse', vietnamese: 'Viêm đĩa đệm – đốt sống nhiễm khuẩn', example: "Remaniements discovertébraux évocateurs d'une spondylodiscite infectieuse." },
     { category: 'Rachis', french: 'Érosion des plateaux vertébraux', vietnamese: 'Bào mòn mâm tận đốt sống', example: 'Érosions irrégulières des plateaux vertébraux adjacents.' },
     { category: 'Rachis', french: 'Collection épidurale', vietnamese: 'Ổ dịch ngoài màng cứng', example: "Recherche d'une éventuelle collection épidurale." },
     { category: 'Neuro', french: 'Effacement des sillons corticaux', vietnamese: 'Xóa các rãnh vỏ não', example: 'Effacement diffus des sillons corticaux.' },
-    { category: 'Général', french: 'Prise de contraste', vietnamese: 'Ngấm thuốc cản quang', example: 'Rehaussement après injection de produit de contraste.' },
-    { category: 'Général', french: 'En faveur de', vietnamese: 'Hướng đến, gợi ý chẩn đoán', example: "Aspect en faveur d'un processus infectieux." },
-    { category: 'Général', french: 'Sans caractère spécifique', vietnamese: 'Không có đặc điểm đặc hiệu', example: 'Quelques adénopathies de petite taille, sans caractère spécifique.' },
 
     // IRM du rachis lombaire – lexique ajouté à partir des cas pédagogiques étudiés.
     { category: 'Rachis lombaire', french: 'Discopathie dégénérative', vietnamese: 'Thoái hóa đĩa đệm', example: 'Discopathie dégénérative étagée, prédominant en L4-L5 et L5-S1.' },
