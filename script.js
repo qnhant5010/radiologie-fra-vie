@@ -92,6 +92,24 @@ function initialize() {
         localStorage.setItem('rf_indexes_v2_migrated', '1');
     }
 
+    // One-time migration after removing the 14 original Rachis vocabulary entries (current indexes 5–18).
+    if (localStorage.getItem('rf_rachis_v3_migrated') !== '1') {
+        for (const key of ['rf_favs', 'rf_known']) {
+            try {
+                const saved = /** @type {unknown} */ (JSON.parse(localStorage.getItem(key) || '[]'));
+                if (Array.isArray(saved)) {
+                    const migrated = saved
+                        .filter(index => Number.isInteger(index) && index >= 0 && !(index >= 5 && index <= 18))
+                        .map(index => index < 5 ? index : index - 14);
+                    localStorage.setItem(key, JSON.stringify(migrated));
+                }
+            } catch {
+                localStorage.setItem(key, '[]');
+            }
+        }
+        localStorage.setItem('rf_rachis_v3_migrated', '1');
+    }
+
     /** @type {RadiologieApp} */
     const app = {
         terms,
