@@ -74,6 +74,24 @@ function wirePageActions(app) {
 function initialize() {
     const { terms, reports, termCategories } = window.RadiologieData;
 
+    // One-time migration after removing vocabulary indexes 17, 18 and 32.
+    if (localStorage.getItem('rf_indexes_v2_migrated') !== '1') {
+        for (const key of ['rf_favs', 'rf_known']) {
+            try {
+                const saved = /** @type {unknown} */ (JSON.parse(localStorage.getItem(key) || '[]'));
+                if (Array.isArray(saved)) {
+                    const migrated = saved
+                        .filter(index => Number.isInteger(index) && index >= 0 && ![17, 18, 32].includes(index))
+                        .map(index => index < 17 ? index : index < 32 ? index - 2 : index - 3);
+                    localStorage.setItem(key, JSON.stringify(migrated));
+                }
+            } catch {
+                localStorage.setItem(key, '[]');
+            }
+        }
+        localStorage.setItem('rf_indexes_v2_migrated', '1');
+    }
+
     /** @type {RadiologieApp} */
     const app = {
         terms,
