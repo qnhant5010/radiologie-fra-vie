@@ -42,8 +42,6 @@ const vocabularyTerms = [
     { category: 'Rachis lombaire', french: 'Lyse isthmique', vietnamese: 'Khuyết eo cung sau đốt sống', example: 'Lyse isthmique bilatérale de L5.' },
     { category: 'Rachis lombaire', french: 'Vertèbre transitionnelle', vietnamese: 'Đốt sống chuyển tiếp thắt lưng – cùng', example: 'Vertèbre transitionnelle avec sacralisation partielle de la dernière vertèbre lombaire.' },
     { category: 'Rachis lombaire', french: 'Cône médullaire', vietnamese: 'Nón tủy', example: 'Cône médullaire de terminaison habituelle en regard de L1.' },
-    { category: 'Rachis lombaire', french: 'Fibrose épidurale', vietnamese: 'Xơ hóa ngoài màng cứng sau phẫu thuật', example: 'Discret rehaussement épidural au contact du site opératoire, pouvant correspondre à une fibrose.' },
-    { category: 'Rachis lombaire', french: 'Infiltration graisseuse musculaire', vietnamese: 'Thâm nhiễm mỡ cơ cạnh sống', example: 'Infiltration graisseuse modérée des muscles paravertébraux.' },
 ];
 
 /** @type {ReportTemplates} */
