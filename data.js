@@ -212,28 +212,29 @@ Discopathie dégénérative prédominant en [niveau], associée à [débord disc
         content: `IRM DU RACHIS LOMBAIRE
 
 Indication :
-Lomboradiculalgie [droite / gauche], à préciser selon le contexte clinique.
+Lomboradiculalgie [droite / gauche] évoluant depuis [durée], dans un contexte de [à compléter].
 
 Technique :
-Séquences sagittales [à préciser], séquence axiale [à préciser].
+Séquence sagittale T2 [Dixon], séquence axiale 3D T2 [SPACE].
 
 Résultats :
 Absence de lésion osseuse focale suspecte.
-Pas d'anomalie du cône médullaire, qui se termine en [niveau].
+Pas d'anomalie du cône médullaire, qui se termine en L1.
 
-En [niveau] : présence d'une hernie discale [médiane / paramédiane droite / paramédiane gauche / foraminale], de type [protrusion / extrusion], avec [absence / présence] de migration [crâniale / caudale].
-[La hernie vient au contact de / refoule / comprime] la racine [à préciser].
-[Préciser le retentissement sur le canal et les foramens.]
+En [L4-L5] : présence d'une hernie discale [médiane / paramédiane droite / paramédiane gauche / foraminale], de type [protrusion / extrusion], [sans migration / avec migration crâniale / caudale].
+Elle vient au contact de [la racine ...], [sans déplacement évident / qu'elle refoule / qu'elle comprime].
+[Pas de rétrécissement canalaire significatif / rétrécissement canalaire de degré ...].
+[Pas de rétrécissement foraminal significatif / rétrécissement foraminal ...].
 
-Aux autres étages :
-[Décrire les éventuelles discopathies, étalements discaux circonférentiels et remaniements dégénératifs.]
-[Pas de rétrécissement foraminal significatif / préciser le côté et le degré du rétrécissement foraminal.]
-[Pas de rétrécissement canalaire significatif / préciser le niveau et la sévérité de la sténose canalaire.]
-Arthrose articulaire postérieure [à préciser selon le niveau et le côté].
+Aux autres étages, [pas de discopathie significative / présence d'une discopathie avec perte du signal hydrique intradiscal].
+[Pas d'étalement discal circonférentiel significatif / étalement discal circonférentiel en ...].
+[Pas de rétrécissement canalaire significatif.]
+[Pas de rétrécissement foraminal significatif.]
+Arthrose articulaire postérieure [absente / discrète / modérée / prononcée], prédominant [à droite / à gauche / de façon bilatérale].
 
 Conclusion :
-Hernie discale [niveau et topographie], [au contact de / refoulant / comprimant] la racine [à préciser].
-[Préciser l'existence et le niveau d'une éventuelle sténose canalaire ou foraminale.]`,
+Hernie discale [niveau], [médiane / paramédiane droite / paramédiane gauche / foraminale], [au contact de / refoulant / comprimant] la racine [nom de la racine].
+[Absence de sténose canalaire ou foraminale significative / sténose canalaire ou foraminale en ...].`,
     },
     {
         region: 'Rachis lombaire',
