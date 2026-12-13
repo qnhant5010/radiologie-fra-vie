@@ -212,29 +212,50 @@ Discopathie dégénérative prédominant en [niveau], associée à [débord disc
         content: `IRM DU RACHIS LOMBAIRE
 
 Indication :
-Lomboradiculalgie [droite / gauche] évoluant depuis [durée], dans un contexte de [à compléter].
+Lombosciatalgie / lomboradiculalgie [droite / gauche].
 
 Technique :
-Séquence sagittale T2 [Dixon], séquence axiale 3D T2 [SPACE].
+Séquences sagittales T1, STIR et 3D T2. Séquences axiales adaptées au niveau étudié. Après injection de gadolinium si indiquée.
 
 Résultats :
 Absence de lésion osseuse focale suspecte.
-Pas d'anomalie du cône médullaire, qui se termine en L1.
+Cône terminal de morphologie et de signal habituels, se terminant à hauteur de [T12-L1 / L1].
 
-En [L4-L5] : présence d'une hernie discale [médiane / paramédiane droite / paramédiane gauche / foraminale], de type [protrusion / extrusion], [sans migration / avec migration crâniale / caudale].
-Elle vient au contact de [la racine ...], [sans déplacement évident / qu'elle refoule / qu'elle comprime].
-[Pas de rétrécissement canalaire significatif / rétrécissement canalaire de degré ...].
-[Pas de rétrécissement foraminal significatif / rétrécissement foraminal ...].
+À l'étage [L5-S1] :
+Pincement discal et déshydratation discale.
+Protrusion discale [médiane / paramédiane gauche], effaçant la graisse épidurale antérieure et exerçant un effet de masse sur le sac dural.
+Elle vient au contact / exerce un conflit avec la racine [S1 gauche] à son émergence du sac dural, qui apparaît [légèrement tuméfiée et œdématiée].
+Discret rétrécissement foraminal bilatéral, sans signe de conflit disco-radiculaire avec les racines [L5].
 
-Aux autres étages, [pas de discopathie significative / présence d'une discopathie avec perte du signal hydrique intradiscal].
-[Pas d'étalement discal circonférentiel significatif / étalement discal circonférentiel en ...].
-[Pas de rétrécissement canalaire significatif.]
-[Pas de rétrécissement foraminal significatif.]
-Arthrose articulaire postérieure [absente / discrète / modérée / prononcée], prédominant [à droite / à gauche / de façon bilatérale].
+À l'étage [L3-L4] :
+Bombement discal global avec saillie médiane et paramédiane droite et migration caudale d'environ [6 mm].
+Absence de rétrécissement canalaire central significatif. Minime rétrécissement foraminal droit.
+Pas de conflit disco-radiculaire évident.
 
-Conclusion :
-Hernie discale [niveau], [médiane / paramédiane droite / paramédiane gauche / foraminale], [au contact de / refoulant / comprimant] la racine [nom de la racine].
-[Absence de sténose canalaire ou foraminale significative / sténose canalaire ou foraminale en ...].`,
+À l'étage [L5-S1] :
+Hernie discale médiane avec migration caudale d'environ [9 mm], venant au contact des racines [S1 bilatérales], surtout à gauche, au niveau intracanalaire, sans conflit disco-radiculaire évident.
+Discopathie protrusive avec pincement discal associé à une arthrose zygapophysaire, responsables d'un rétrécissement foraminal bilatéral [modéré à sévère], plus marqué à droite, mettant à l'étroit les racines [L5] au niveau de leur trajet foraminal.
+
+À l'étage [L4-L5] :
+Volumineuse protrusion discale médiane et paramédiane bilatérale, en cours d'exclusion, s'étendant sur environ [29 mm] de hauteur ([12 mm] en céphalique et [17 mm] en caudale).
+Hyposignal T1, hypersignal STIR, sans rehaussement après injection de gadolinium.
+Responsable d'un rétrécissement canalaire sévère, grade Schizas [D], et d'un conflit avec l'émergence durale des racines [L5], prédominant à gauche.
+
+Aux autres étages :
+Absence de saillie discale significative / bombement discal global sans retentissement canalaire central ou foraminal significatif.
+Préciser séparément les rétrécissements canalaires, foraminales et les rapports avec les racines à chaque étage.
+
+Conclusion – formulations issues des CR :
+- Protrusion paramédiane gauche [L5-S1] conflictuelle avec la racine [S1 gauche] à son émergence du sac dural.
+- Hernie discale médiane [L5-S1] avec migration caudale de [9 mm], venant au contact des racines [S1 bilatérales], surtout à gauche, sans conflit disco-radiculaire évident.
+- Volumineuse protrusion discale médiane et paramédiane bilatérale [L4-L5], en cours d'exclusion, responsable d'une sténose canalaire sévère [Schizas D] et conflictuelle avec l'émergence durale des racines [L5], prédominant à gauche.
+
+Suivi postopératoire – ancienne hernie discale :
+Après cure chirurgicale d'une hernie discale [L5-S1], stabilité du bombement discal circonférentiel venant discrètement au contact de l'émergence durale de la racine [S1 droite].
+Discret rehaussement au sein du récessus latéral [droit], à proximité de la zone d'exérèse de l'ancienne protrusion discale : cicatrice péridurale symptomatique ? Aspect aspécifique ?
+Cette description correspond au CR postopératoire fourni ; elle ne décrit pas de récidive herniaire certaine.
+
+`,
     },
     {
         region: 'Rachis lombaire',
