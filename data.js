@@ -123,6 +123,34 @@ Pas d'anomalie osseuse significative décelable au scanner.`,
     },
     {
         region: 'Rachis cervical et dorsal',
+        context: 'Dégénératif',
+        content: `IRM DU RACHIS CERVICAL
+
+INDICATION :
+Paresthésie distale des quatre membres dans un contexte d'arthrose cervicale connue.
+Suspicion de syndrome pyramidal.
+
+TECHNIQUE :
+Séquences sagittales STIR, sagittale 3D T2 CUBE et sagittales T1 sans injection de gadolinium, centrées sur le rachis cervical.
+
+RÉSULTAT :
+Absence d'anomalie de signal osseuse suspecte.
+
+La courbure sagittale et le mur vertébral postérieur sont respectés.
+Le canal osseux cervical est de dimensions normales. Il est rétréci par des saillies disco-ostéophytiques étagées de C4-C5, C5-C6 et C6-C7, associées à une arthrose interapophysaire postérieure, réduisant les espaces liquidiens périmédullaires aux étages C5-C6 et C6-C7, sans signe de myélopathie cervicarthrosique.
+Le cordon médullaire est de morphologie et de signal normaux.
+
+Étage C4-C5 : protrusion discale médiane et foraminale droite rétrécissant le foramen correspondant, sans signe de conflit disco-radiculaire.
+
+Étage C5-C6 : barre disco-ostéophytique avec rétrécissement foraminal prédominant à gauche, venant au contact de la racine C6 gauche.
+
+Étage C6-C7 : légère protrusion médiane sans rétrécissement foraminal significatif. Atteinte œdémateuse Modic 1 des plateaux vertébraux sus- et sous-jacents.
+
+CONCLUSION :
+Cervicarthrose aux étages C4-C5, C5-C6 et C6-C7, avec composante congestive à l'étage C6-C7, responsable d'un rétrécissement canalaire cervical central modéré, sans signe de myélopathie cervicarthrosique.`,
+    },
+    {
+        region: 'Rachis cervical et dorsal',
         context: 'Pathologique – exemple infectieux',
         content: `SCANNER DU RACHIS CERVICAL ET DORSAL
 
