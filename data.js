@@ -180,9 +180,13 @@ Technique : Séquences sagittales T1, T2 et STIR, séquence 3D T2 avec reconstru
 
 Résultats :
 Remaniements dégénératifs discovertébraux étagés, prédominant en [niveau].
-Diminution du signal T2 discal en rapport avec une déshydratation, associée à un [pincement discal / débord discal circonférentiel].
-Éventuels remaniements des plateaux vertébraux de type Modic [1 / 2 / 3].
-Arthrose interapophysaire postérieure [à préciser].
+Diminution du signal T2 du disque en rapport avec une déshydratation discale.
+Pincement discal [discret / modéré / marqué] en [niveau].
+Débord discal circonférentiel [discret / modéré], venant [au contact du sac dural / réduire les récessus latéraux / rétrécir les foramens].
+Protrusion discale [médiane / paramédiane droite / paramédiane gauche / foraminale], sans ou avec retentissement sur les structures nerveuses.
+Remaniements des plateaux vertébraux de type Modic [1 / 2], en regard de [niveau].
+Arthrose interapophysaire postérieure [droite / gauche / bilatérale], pouvant contribuer au rétrécissement canalaire ou foraminal.
+Formulations utiles : « hauteur discale diminuée » ; « perte du signal T2 discal » ; « débord discal à base large » ; « fissure annulaire postérieure » (si identifiable).
 Préciser pour chaque étage le calibre du canal, des récessus latéraux et des foramens ainsi que les rapports avec les racines.
 Cône médullaire de morphologie et de signal habituels.
 
@@ -199,9 +203,10 @@ Indication : Lombosciatalgie [droite / gauche / bilatérale].
 Technique : Séquences sagittales T1, T2 et STIR, séquence 3D T2 avec analyse axiale des étages discaux.
 
 Résultats :
-En [niveau], hernie discale [médiane / paramédiane droite / paramédiane gauche / foraminale], de type [protrusion / extrusion], avec éventuelle migration [crâniale / caudale] sur [x] mm.
-La hernie [vient au contact / refoule / comprime] la racine [nom de la racine] dans [le récessus latéral / sa zone d'émergence durale / le foramen].
-Préciser le retentissement sur le sac dural, le canal central et les foramens.
+En [niveau], hernie discale [médiane / paramédiane droite / paramédiane gauche / foraminale ou extraforaminale], de type [protrusion / extrusion], avec éventuelle migration [crâniale / caudale] sur [x] mm.
+Rapports avec la racine : « au contact de la racine [X], sans déplacement évident » ; « refoulant la racine [X] » ; « comprimant la racine [X] » ; « conflit disco-radiculaire avec la racine [X] » (à réserver à un conflit morphologique net).
+En cas d'absence de conflit : « sans signe de conflit disco-radiculaire individualisable ».
+Préciser le côté, la racine concernée, le récessus latéral ou le foramen, ainsi que le retentissement sur le sac dural et le canal central.
 Étudier les autres étages et signaler les éventuels remaniements dégénératifs associés.
 
 Conclusion :
@@ -218,8 +223,11 @@ Technique : Séquences sagittales T1, T2 et STIR, séquence 3D T2 avec reconstru
 
 Résultats :
 Rétrécissement du canal rachidien en [niveau], lié à l'association de [débord discal circonférentiel], [hypertrophie des ligaments jaunes] et [arthrose interapophysaire postérieure].
-Réduction des espaces liquidien périmédullaire / périradiculaire avec sténose canalaire cotée [A / B / C / D] selon Schizas.
-Préciser le retentissement sur les récessus latéraux et les foramens ainsi que les éventuels conflits radiculaires.
+Formulations selon la sévérité : « discret rétrécissement canalaire » ; « sténose canalaire modérée » ; « sténose canalaire serrée ».
+Décrire l'effacement du liquide cérébrospinal autour des racines de la queue de cheval et, si utilisé, préciser le grade selon la classification de Schizas.
+Rechercher une réduction des récessus latéraux : « rétrécissement du récessus latéral droit/gauche avec contact ou compression de la racine traversante [X] ».
+Décrire séparément les foramens : « rétrécissement foraminal [droit / gauche / bilatéral], [léger / modéré / sévère] ».
+Préciser les éventuels conflits radiculaires et leur côté.
 
 Conclusion :
 Sténose canalaire [modérée / sévère] en [niveau], grade [x] selon Schizas, d'origine dégénérative, avec [absence / présence] de conflit radiculaire associé.`,
