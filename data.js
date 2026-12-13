@@ -20,8 +20,6 @@ const vocabularyTerms = [
     { category: 'Rachis', french: 'Arthrose articulaire postérieure congestive', group: 'Spécialisé', vietnamese: 'Thoái hóa khớp liên mỏm sau có phản ứng viêm', example: 'Arthrose articulaire postérieure assez prononcée, modérément congestive à gauche comme à droite.' },
     { category: 'Rachis', french: 'Épaississement ligamentaire postérieur', group: 'Spécialisé', vietnamese: 'Dày dây chằng phía sau', example: 'Sténose canalaire en rapport avec un épaississement ligamentaire postérieur.' },
     { category: 'Rachis', french: 'Étalement discal circonférentiel', group: 'Spécialisé', vietnamese: 'Phình đĩa đệm lan tỏa chu vi', example: 'Étalement discal circonférentiel associé à une ostéophytose minime.' },
-    { category: 'Rachis', french: 'Sténose canalaire de grade Schizas C', group: 'Spécialisé', vietnamese: 'Hẹp ống sống mức Schizas C', example: 'Sténose canalaire Schizas C.' },
-    { category: 'Rachis', french: 'Sténose canalaire de grade Schizas C-D', group: 'Spécialisé', vietnamese: 'Hẹp ống sống mức Schizas C-D', example: 'Présence d’un rétrécissement canalaire, Schizas C-D.' },
     { category: 'Rachis', french: 'Discopathie mécanique commune', group: 'Spécialisé', vietnamese: 'Bệnh lý đĩa đệm cơ học thường gặp', example: 'Discopathie mécanique commune avec étalement discal global, prédominant aux étages L4-L5 et L3-L4.' },
     { category: 'Rachis', french: 'Collection épidurale', group: 'Spécialisé', vietnamese: 'Ổ dịch ngoài màng cứng', example: "Recherche d'une éventuelle collection épidurale." },
     { category: 'Neuro', french: 'Effacement des sillons corticaux', group: 'Spécialisé', vietnamese: 'Xóa các rãnh vỏ não', example: 'Effacement diffus des sillons corticaux.' },
@@ -37,7 +35,6 @@ const vocabularyTerms = [
     { category: 'Rachis', french: 'Conflit disco-radiculaire', group: 'Spécialisé', vietnamese: 'Xung đột đĩa đệm – rễ thần kinh', example: 'Conflit disco-radiculaire avec la racine S1 gauche dans le récessus latéral.' },
     { category: 'Rachis', french: 'Contact radiculaire', group: 'Spécialisé', vietnamese: 'Tiếp xúc với rễ thần kinh', example: 'Le débord discal vient au contact de la racine L5, sans déplacement évident.' },
     { category: 'Rachis', french: 'Refoulement radiculaire', group: 'Spécialisé', vietnamese: 'Đẩy lệch rễ thần kinh', example: 'La hernie refoule la racine S1 au niveau de son émergence durale.' },
-    { category: 'Rachis', french: 'Sténose canalaire', group: 'Spécialisé', vietnamese: 'Hẹp ống sống', example: 'Sténose canalaire constitutionnelle et dégénérative.' },
     { category: 'Rachis', french: 'Récessus latéral', group: 'Spécialisé', vietnamese: 'Ngách bên ống sống', example: 'Réduction du calibre des récessus latéraux au contact des racines traversantes.' },
     { category: 'Rachis', french: 'Arthrose interapophysaire postérieure', group: 'Spécialisé', vietnamese: 'Thoái hóa khớp liên mỏm sau', example: 'Arthrose interapophysaire postérieure bilatérale, prédominant en L4-L5.' },
     { category: 'Rachis', french: 'Hypertrophie du ligament jaune', group: 'Spécialisé', vietnamese: 'Phì đại dây chằng vàng', example: 'Hypertrophie des ligaments jaunes participant au rétrécissement canalaire.' },
@@ -266,26 +263,6 @@ Conclusion :
 Hernie discale [niveau], [médiane / paramédiane droite / paramédiane gauche / foraminale], [au contact de / refoulant / comprimant] la racine [nom].
 [Sans / avec] migration [crâniale / caudale].
 [Absence / présence] de sténose canalaire ou foraminale significative.`,
-    },
-    {
-        region: 'Rachis lombaire',
-        context: 'Sténose canalaire',
-        content: `IRM DU RACHIS LOMBAIRE
-
-Indication : Suspicion de canal lombaire étroit / claudication neurogène.
-
-Technique : Séquences sagittales T1, T2 et STIR, séquence 3D T2 avec reconstructions axiales.
-
-Résultats :
-Rétrécissement du canal rachidien en [niveau], lié à l'association de [débord discal circonférentiel], [hypertrophie des ligaments jaunes] et [arthrose interapophysaire postérieure].
-Formulations selon la sévérité : « discret rétrécissement canalaire » ; « sténose canalaire modérée » ; « sténose canalaire serrée ».
-Décrire l'effacement du liquide cérébrospinal autour des racines de la queue de cheval et, si utilisé, préciser le grade selon la classification de Schizas.
-Rechercher une réduction des récessus latéraux : « rétrécissement du récessus latéral droit/gauche avec contact ou compression de la racine traversante [X] ».
-Décrire séparément les foramens : « rétrécissement foraminal [droit / gauche / bilatéral], [léger / modéré / sévère] ».
-Préciser les éventuels conflits radiculaires et leur côté.
-
-Conclusion :
-Sténose canalaire [modérée / sévère] en [niveau], grade [x] selon Schizas, d'origine dégénérative, avec [absence / présence] de conflit radiculaire associé.`,
     },
     {
         region: 'Rachis lombaire',
