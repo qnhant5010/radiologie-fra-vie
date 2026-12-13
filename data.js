@@ -289,36 +289,6 @@ Sténose canalaire [modérée / sévère] en [niveau], grade [x] selon Schizas, 
     },
     {
         region: 'Rachis lombaire',
-        context: 'Dégénératif',
-        content: `IRM DU RACHIS LOMBAIRE
-
-Indication :
-Bilan complémentaire d'une lombo-radiculalgie à bascule avec hypoesthésie des 3e, 4e et 5e orteils du pied gauche, sans déficit moteur.
-
-Technique :
-Séquence sagittale T2 Dixon, séquence axiale 3D T2 SPACE.
-
-Résultats :
-Absence de lésion osseuse focale suspecte.
-Pas d'anomalie du cône médullaire, qui se termine en L1.
-Infiltration graisseuse modérée des muscles paravertébraux.
-
-On note en revanche la présence de six vertèbres de morphologie lombaire, avec sacralisation gauche de la sixième vertèbre. Pour ce compte rendu, la sixième vertèbre est dénommée L5.
-
-L5-S1 : pas de discopathie mise en évidence. Pas de rétrécissement foraminal ni de rétrécissement canalaire significatif. Arthrose articulaire postérieure modérée, prédominant à droite.
-
-L4-L5 : discopathie avec perte partielle du signal hydrique intradiscal. Réaction ostéophytique postérieure associée à un pincement minime. Minime réaction œdémateuse du plateau vertébral supérieur de L5, du côté droit, de type Modic I. Rétrécissement foraminal bilatéral non serré, a priori non conflictuel. Arthrose articulaire postérieure assez prononcée, modérément congestive à gauche comme à droite. Présence d'un rétrécissement canalaire, Schizas C-D, en rapport avec un épaississement ligamentaire postérieur, un étalement discal circonférentiel et une ostéophytose minime.
-
-L3-L4 : présence également d'une perte très modérée du signal hydrique intradiscal. Étalement discal circonférentiel moins marqué. Sténose canalaire Schizas C. Pas de rétrécissement foraminal significatif. Arthrose articulaire postérieure prédominant du côté droit.
-
-L2-L3 : pas de sténose canalaire. Pas de sténose foraminale.
-
-Conclusion :
-Discopathie mécanique commune avec étalement discal global, prédominant aux étages L4-L5 et L3-L4, avec sténose canalaire en regard, prédominant en L4-L5.
-Pas de sténose foraminale significative.`,
-    },
-    {
-        region: 'Rachis lombaire',
         context: 'Postopératoire',
         content: `IRM DU RACHIS LOMBAIRE
 
