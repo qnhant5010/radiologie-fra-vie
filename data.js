@@ -51,6 +51,8 @@ const vocabularyTerms = [
     { category: 'Rachis', french: 'Venant au contact de la racine S1 à son émergence durale', group: 'Spécialisé', vietnamese: 'Tiếp xúc với rễ S1 tại vị trí rễ xuất phát từ túi màng cứng', example: 'La protrusion discale vient au contact de la racine S1 à son émergence durale.' },
     { category: 'Rachis', french: 'Conflit disco-radiculaire avec la racine S1 gauche', group: 'Spécialisé', vietnamese: 'Xung đột đĩa đệm – rễ thần kinh với rễ S1 trái', example: 'Conflit disco-radiculaire avec la racine S1 gauche.' },
     { category: 'Rachis', french: 'Arthrose interapophysaire postérieure modérée bilatérale', group: 'Spécialisé', vietnamese: 'Thoái hóa khớp liên mỏm sau mức độ vừa hai bên', example: 'Arthrose interapophysaire postérieure modérée bilatérale.' },
+    { category: 'Rachis', french: "Absence d'arthrose interapophysaire postérieure significative", group: 'Spécialisé', vietnamese: 'Không có thoái hóa khớp liên mỏm sau đáng kể', example: "Absence d'arthrose interapophysaire postérieure significative." },
+    { category: 'Rachis', french: 'Hypertrophie des articulations interapophysaires postérieures responsable d’un rétrécissement des récessus latéraux', group: 'Spécialisé', vietnamese: 'Phì đại các khớp liên mỏm sau gây hẹp các ngách bên ống sống', example: 'Hypertrophie des articulations interapophysaires postérieures responsable d’un rétrécissement des récessus latéraux.' },
 ];
 
 /** @type {ReportTemplates} */
