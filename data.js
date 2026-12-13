@@ -10,6 +10,19 @@ const vocabularyTerms = [
     { category: 'Abdomen', french: 'Infiltration de la graisse', group: 'Spécialisé', vietnamese: 'Thâm nhiễm mô mỡ', example: 'Infiltration de la graisse périlésionnelle.' },
     { category: 'Rachis', french: 'Spondylodiscite infectieuse', group: 'Spécialisé', vietnamese: 'Viêm đĩa đệm – đốt sống nhiễm khuẩn', example: "Remaniements discovertébraux évocateurs d'une spondylodiscite infectieuse." },
     { category: 'Rachis', french: 'Érosion des plateaux vertébraux', group: 'Spécialisé', vietnamese: 'Bào mòn mâm tận đốt sống', example: 'Érosions irrégulières des plateaux vertébraux adjacents.' },
+    { category: 'Rachis', french: 'Vertèbres de morphologie lombaire', group: 'Spécialisé', vietnamese: 'Các đốt sống có hình thái thắt lưng', example: 'Présence de six vertèbres de morphologie lombaire.' },
+    { category: 'Rachis', french: 'Sacralisation unilatérale', group: 'Spécialisé', vietnamese: 'Biến thể cùng hóa một bên', example: 'Présence d’une sacralisation gauche de la sixième vertèbre.' },
+    { category: 'Rachis', french: 'Perte du signal hydrique intradiscal', group: 'Spécialisé', vietnamese: 'Giảm tín hiệu nước trong đĩa đệm', example: 'Discopathie avec perte partielle du signal hydrique intradiscal.' },
+    { category: 'Rachis', french: 'Réaction ostéophytique postérieure', group: 'Spécialisé', vietnamese: 'Phản ứng tạo gai xương phía sau', example: 'Réaction ostéophytique postérieure associée à un pincement minime.' },
+    { category: 'Rachis', french: 'Pincement discal minime', group: 'Spécialisé', vietnamese: 'Hẹp khe đĩa đệm rất nhẹ', example: 'Réaction ostéophytique postérieure associée à un pincement minime.' },
+    { category: 'Rachis', french: 'Remaniement de type Modic I', group: 'Spécialisé', vietnamese: 'Biến đổi mâm tận kiểu Modic I', example: 'Minime réaction œdémateuse du plateau vertébral supérieur de L5, du côté droit, de type Modic I.' },
+    { category: 'Rachis', french: 'Rétrécissement foraminal non serré', group: 'Spécialisé', vietnamese: 'Hẹp lỗ liên hợp không khít', example: 'Rétrécissement foraminal bilatéral non serré, a priori non conflictuel.' },
+    { category: 'Rachis', french: 'Arthrose articulaire postérieure congestive', group: 'Spécialisé', vietnamese: 'Thoái hóa khớp liên mỏm sau có phản ứng viêm', example: 'Arthrose articulaire postérieure assez prononcée, modérément congestive à gauche comme à droite.' },
+    { category: 'Rachis', french: 'Épaississement ligamentaire postérieur', group: 'Spécialisé', vietnamese: 'Dày dây chằng phía sau', example: 'Sténose canalaire en rapport avec un épaississement ligamentaire postérieur.' },
+    { category: 'Rachis', french: 'Étalement discal circonférentiel', group: 'Spécialisé', vietnamese: 'Phình đĩa đệm lan tỏa chu vi', example: 'Étalement discal circonférentiel associé à une ostéophytose minime.' },
+    { category: 'Rachis', french: 'Sténose canalaire de grade Schizas C', group: 'Spécialisé', vietnamese: 'Hẹp ống sống mức Schizas C', example: 'Sténose canalaire Schizas C.' },
+    { category: 'Rachis', french: 'Sténose canalaire de grade Schizas C-D', group: 'Spécialisé', vietnamese: 'Hẹp ống sống mức Schizas C-D', example: 'Présence d’un rétrécissement canalaire, Schizas C-D.' },
+    { category: 'Rachis', french: 'Discopathie mécanique commune', group: 'Spécialisé', vietnamese: 'Bệnh lý đĩa đệm cơ học thường gặp', example: 'Discopathie mécanique commune avec étalement discal global, prédominant aux étages L4-L5 et L3-L4.' },
     { category: 'Rachis', french: 'Collection épidurale', group: 'Spécialisé', vietnamese: 'Ổ dịch ngoài màng cứng', example: "Recherche d'une éventuelle collection épidurale." },
     { category: 'Neuro', french: 'Effacement des sillons corticaux', group: 'Spécialisé', vietnamese: 'Xóa các rãnh vỏ não', example: 'Effacement diffus des sillons corticaux.' },
 
@@ -234,6 +247,36 @@ Sténose canalaire [modérée / sévère] en [niveau], grade [x] selon Schizas, 
     },
     {
         region: 'Rachis lombaire',
+    {
+        region: 'Rachis lombaire',
+        context: 'Discopathie mécanique commune – exemple',
+        content: `IRM DU RACHIS LOMBAIRE
+
+Indication :
+Bilan complémentaire d'une lombo-radiculalgie à bascule avec hypoesthésie des 3e, 4e et 5e orteils du pied gauche, sans déficit moteur.
+
+Technique :
+Séquence sagittale T2 Dixon, séquence axiale 3D T2 SPACE.
+
+Résultats :
+Absence de lésion osseuse focale suspecte.
+Pas d'anomalie du cône médullaire, qui se termine en L1.
+Infiltration graisseuse modérée des muscles paravertébraux.
+
+On note en revanche la présence de six vertèbres de morphologie lombaire, avec sacralisation gauche de la sixième vertèbre. Pour ce compte rendu, la sixième vertèbre est dénommée L5.
+
+L5-S1 : pas de discopathie mise en évidence. Pas de rétrécissement foraminal ni de rétrécissement canalaire significatif. Arthrose articulaire postérieure modérée, prédominant à droite.
+
+L4-L5 : discopathie avec perte partielle du signal hydrique intradiscal. Réaction ostéophytique postérieure associée à un pincement minime. Minime réaction œdémateuse du plateau vertébral supérieur de L5, du côté droit, de type Modic I. Rétrécissement foraminal bilatéral non serré, a priori non conflictuel. Arthrose articulaire postérieure assez prononcée, modérément congestive à gauche comme à droite. Présence d'un rétrécissement canalaire, Schizas C-D, en rapport avec un épaississement ligamentaire postérieur, un étalement discal circonférentiel et une ostéophytose minime.
+
+L3-L4 : présence également d'une perte très modérée du signal hydrique intradiscal. Étalement discal circonférentiel moins marqué. Sténose canalaire Schizas C. Pas de rétrécissement foraminal significatif. Arthrose articulaire postérieure prédominant du côté droit.
+
+L2-L3 : pas de sténose canalaire. Pas de sténose foraminale.
+
+Conclusion :
+Discopathie mécanique commune avec étalement discal global, prédominant aux étages L4-L5 et L3-L4, avec sténose canalaire en regard, prédominant en L4-L5.
+Pas de sténose foraminale significative.`,
+    },
         context: 'Postopératoire',
         content: `IRM DU RACHIS LOMBAIRE
 
