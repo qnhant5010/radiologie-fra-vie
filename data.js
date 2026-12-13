@@ -40,6 +40,17 @@ const vocabularyTerms = [
     { category: 'Rachis', french: 'Hypertrophie du ligament jaune', group: 'Spécialisé', vietnamese: 'Phì đại dây chằng vàng', example: 'Hypertrophie des ligaments jaunes participant au rétrécissement canalaire.' },
     { category: 'Rachis', french: 'Lyse isthmique', group: 'Spécialisé', vietnamese: 'Khuyết eo cung sau đốt sống', example: 'Lyse isthmique bilatérale de L5.' },
     { category: 'Rachis', french: 'Vertèbre transitionnelle', group: 'Spécialisé', vietnamese: 'Đốt sống chuyển tiếp thắt lưng – cùng', example: 'Vertèbre transitionnelle avec sacralisation partielle de la dernière vertèbre lombaire.' },
+    // 10 formulations à retenir – IRM du rachis lombaire.
+    { category: 'Rachis', french: 'Perte partielle du signal hydrique intradiscal', group: 'Spécialisé', vietnamese: 'Giảm một phần tín hiệu nước trong đĩa đệm', example: 'Perte partielle du signal hydrique intradiscal.' },
+    { category: 'Rachis', french: 'Étalement discal circonférentiel', group: 'Spécialisé', vietnamese: 'Phình đĩa đệm lan tỏa chu vi', example: 'Étalement discal circonférentiel.' },
+    { category: 'Rachis', french: 'Protrusion discale médiane et paramédiane', group: 'Spécialisé', vietnamese: 'Lồi đĩa đệm trung tâm và cạnh trung tâm', example: 'Protrusion discale médiane et paramédiane.' },
+    { category: 'Rachis', french: 'Hernie discale avec migration caudale', group: 'Spécialisé', vietnamese: 'Thoát vị đĩa đệm di trú xuống dưới', example: 'Hernie discale avec migration caudale.' },
+    { category: 'Rachis', french: 'Pas de rétrécissement canalaire significatif', group: 'Spécialisé', vietnamese: 'Không có hẹp ống sống đáng kể', example: 'Pas de rétrécissement canalaire significatif.' },
+    { category: 'Rachis', french: 'Sténose canalaire Schizas C-D', group: 'Spécialisé', vietnamese: 'Hẹp ống sống độ Schizas C-D', example: 'Sténose canalaire Schizas C-D.' },
+    { category: 'Rachis', french: 'Pas de rétrécissement foraminal significatif', group: 'Spécialisé', vietnamese: 'Không có hẹp lỗ liên hợp đáng kể', example: 'Pas de rétrécissement foraminal significatif.' },
+    { category: 'Rachis', french: 'Venant au contact de la racine S1 à son émergence durale', group: 'Spécialisé', vietnamese: 'Tiếp xúc với rễ S1 tại vị trí rễ xuất phát từ túi màng cứng', example: 'La protrusion discale vient au contact de la racine S1 à son émergence durale.' },
+    { category: 'Rachis', french: 'Conflit disco-radiculaire avec la racine S1 gauche', group: 'Spécialisé', vietnamese: 'Xung đột đĩa đệm – rễ thần kinh với rễ S1 trái', example: 'Conflit disco-radiculaire avec la racine S1 gauche.' },
+    { category: 'Rachis', french: 'Arthrose interapophysaire postérieure modérée bilatérale', group: 'Spécialisé', vietnamese: 'Thoái hóa khớp liên mỏm sau mức độ vừa hai bên', example: 'Arthrose interapophysaire postérieure modérée bilatérale.' },
 ];
 
 /** @type {ReportTemplates} */
