@@ -31,17 +31,10 @@ const vocabularyTerms = [
     { category: 'Rachis lombaire', french: 'Refoulement radiculaire', vietnamese: 'Đẩy lệch rễ thần kinh', example: 'La hernie refoule la racine S1 au niveau de son émergence durale.' },
     { category: 'Rachis lombaire', french: 'Sténose canalaire', vietnamese: 'Hẹp ống sống', example: 'Sténose canalaire constitutionnelle et dégénérative.' },
     { category: 'Rachis lombaire', french: 'Récessus latéral', vietnamese: 'Ngách bên ống sống', example: 'Réduction du calibre des récessus latéraux au contact des racines traversantes.' },
-    { category: 'Rachis lombaire', french: 'Sténose foraminale', vietnamese: 'Hẹp lỗ liên hợp', example: 'Sténose foraminale bilatérale, prédominant à droite.' },
-    { category: 'Rachis lombaire', french: 'Classification de Schizas', vietnamese: 'Phân độ hẹp ống sống theo Schizas', example: 'Sténose canalaire sévère de grade D selon la classification de Schizas.' },
     { category: 'Rachis lombaire', french: 'Arthrose interapophysaire postérieure', vietnamese: 'Thoái hóa khớp liên mỏm sau', example: 'Arthrose interapophysaire postérieure bilatérale, prédominant en L4-L5.' },
     { category: 'Rachis lombaire', french: 'Hypertrophie du ligament jaune', vietnamese: 'Phì đại dây chằng vàng', example: 'Hypertrophie des ligaments jaunes participant au rétrécissement canalaire.' },
-    { category: 'Rachis lombaire', french: 'Remaniements Modic de type 1', vietnamese: 'Biến đổi Modic type 1 (phù viêm)', example: 'Remaniements inflammatoires des plateaux adjacents de type Modic 1.' },
-    { category: 'Rachis lombaire', french: 'Remaniements Modic de type 2', vietnamese: 'Biến đổi Modic type 2 (thoái hóa mỡ)', example: 'Remaniements graisseux des plateaux vertébraux de type Modic 2.' },
-    { category: 'Rachis lombaire', french: 'Antélisthésis', vietnamese: 'Trượt đốt sống ra trước', example: 'Discret antélisthésis de L5 sur S1.' },
-    { category: 'Rachis lombaire', french: 'Rétrolisthésis', vietnamese: 'Trượt đốt sống ra sau', example: 'Rétrolisthésis de faible grade de L5 sur S1.' },
     { category: 'Rachis lombaire', french: 'Lyse isthmique', vietnamese: 'Khuyết eo cung sau đốt sống', example: 'Lyse isthmique bilatérale de L5.' },
     { category: 'Rachis lombaire', french: 'Vertèbre transitionnelle', vietnamese: 'Đốt sống chuyển tiếp thắt lưng – cùng', example: 'Vertèbre transitionnelle avec sacralisation partielle de la dernière vertèbre lombaire.' },
-    { category: 'Rachis lombaire', french: 'Cône médullaire', vietnamese: 'Nón tủy', example: 'Cône médullaire de terminaison habituelle en regard de L1.' },
 ];
 
 /** @type {ReportTemplates} */
