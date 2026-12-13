@@ -211,19 +211,29 @@ Discopathie dégénérative prédominant en [niveau], associée à [débord disc
         context: 'Hernie discale / conflit radiculaire',
         content: `IRM DU RACHIS LOMBAIRE
 
-Indication : Lombosciatalgie [droite / gauche / bilatérale].
+Indication :
+Lomboradiculalgie [droite / gauche], à préciser selon le contexte clinique.
 
-Technique : Séquences sagittales T1, T2 et STIR, séquence 3D T2 avec analyse axiale des étages discaux.
+Technique :
+Séquences sagittales [à préciser], séquence axiale [à préciser].
 
 Résultats :
-En [niveau], hernie discale [médiane / paramédiane droite / paramédiane gauche / foraminale ou extraforaminale], de type [protrusion / extrusion], avec éventuelle migration [crâniale / caudale] sur [x] mm.
-Rapports avec la racine : « au contact de la racine [X], sans déplacement évident » ; « refoulant la racine [X] » ; « comprimant la racine [X] » ; « conflit disco-radiculaire avec la racine [X] » (à réserver à un conflit morphologique net).
-En cas d'absence de conflit : « sans signe de conflit disco-radiculaire individualisable ».
-Préciser le côté, la racine concernée, le récessus latéral ou le foramen, ainsi que le retentissement sur le sac dural et le canal central.
-Étudier les autres étages et signaler les éventuels remaniements dégénératifs associés.
+Absence de lésion osseuse focale suspecte.
+Pas d'anomalie du cône médullaire, qui se termine en [niveau].
+
+En [niveau] : présence d'une hernie discale [médiane / paramédiane droite / paramédiane gauche / foraminale], de type [protrusion / extrusion], avec [absence / présence] de migration [crâniale / caudale].
+[La hernie vient au contact de / refoule / comprime] la racine [à préciser].
+[Préciser le retentissement sur le canal et les foramens.]
+
+Aux autres étages :
+[Décrire les éventuelles discopathies, étalements discaux circonférentiels et remaniements dégénératifs.]
+[Pas de rétrécissement foraminal significatif / préciser le côté et le degré du rétrécissement foraminal.]
+[Pas de rétrécissement canalaire significatif / préciser le niveau et la sévérité de la sténose canalaire.]
+Arthrose articulaire postérieure [à préciser selon le niveau et le côté].
 
 Conclusion :
-Hernie discale [niveau et topographie], [au contact de / conflictuelle avec] la racine [racine], avec [absence / présence] de sténose canalaire significative.`,
+Hernie discale [niveau et topographie], [au contact de / refoulant / comprimant] la racine [à préciser].
+[Préciser l'existence et le niveau d'une éventuelle sténose canalaire ou foraminale.]`,
     },
     {
         region: 'Rachis lombaire',
