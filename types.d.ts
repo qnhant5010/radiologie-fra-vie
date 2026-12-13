@@ -1,6 +1,7 @@
 type TermCategory = string;
 
 type VocabularyTerm = {
+    group: 'Spécialisé' | 'Vie quotidienne';
     category: TermCategory;
     french: string;
     vietnamese: string;
