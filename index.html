@@ -74,7 +74,13 @@
         <section id="dictionary" class="page">
             <div class="kicker">Lexique spécialisé</div>
             <h2>Dictionnaire Radiologie Français – Việt</h2>
-            <input id="search" placeholder="Rechercher : épanchement, ganglionnaire, spondylodiscite…">
+            <label for="vocabularyGroup">Type de vocabulaire</label>
+            <select id="vocabularyGroup">
+                <option value="Spécialisé">Vocabulaire spécialisé</option>
+                <option value="Vie quotidienne">Vocabulaire de la vie quotidienne</option>
+            </select>
+            <input id="search" placeholder="Rechercher un mot ou une expression…">
+            <label for="category">Spécialité</label>
             <select id="category"></select>
             <div id="dictionaryList" class="list"></div>
         </section>
