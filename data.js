@@ -279,8 +279,6 @@ Sténose canalaire [modérée / sévère] en [niveau], grade [x] selon Schizas, 
     },
     {
         region: 'Rachis lombaire',
-    {
-        region: 'Rachis lombaire',
         context: 'Discopathie mécanique commune – exemple',
         content: `IRM DU RACHIS LOMBAIRE
 
@@ -309,6 +307,8 @@ Conclusion :
 Discopathie mécanique commune avec étalement discal global, prédominant aux étages L4-L5 et L3-L4, avec sténose canalaire en regard, prédominant en L4-L5.
 Pas de sténose foraminale significative.`,
     },
+    {
+        region: 'Rachis lombaire',
         context: 'Postopératoire',
         content: `IRM DU RACHIS LOMBAIRE
 
