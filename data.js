@@ -16,7 +16,7 @@ const vocabularyTerms = [
     { category: 'Neuro', french: 'Effacement des sillons corticaux', vietnamese: 'Xóa các rãnh vỏ não', example: 'Effacement diffus des sillons corticaux.' },
     { category: 'Général', french: 'Prise de contraste', vietnamese: 'Ngấm thuốc cản quang', example: 'Rehaussement après injection de produit de contraste.' },
     { category: 'Général', french: 'En faveur de', vietnamese: 'Hướng đến, gợi ý chẩn đoán', example: "Aspect en faveur d'un processus infectieux." },
-    { category: 'Général', french: 'Sans caractère spécifique', vietnamese: 'Không có đặc điểm đặc hiệu', example: 'Quelques adénopathies de petite taille, sans caractère spécifique.' }
+    { category: 'Général', french: 'Sans caractère spécifique', vietnamese: 'Không có đặc điểm đặc hiệu', example: 'Quelques adénopathies de petite taille, sans caractère spécifique.' },
 
     // IRM du rachis lombaire – lexique ajouté à partir des cas pédagogiques étudiés.
     { category: 'Rachis lombaire', french: 'Discopathie dégénérative', vietnamese: 'Thoái hóa đĩa đệm', example: 'Discopathie dégénérative étagée, prédominant en L4-L5 et L5-S1.' },
@@ -162,8 +162,7 @@ Décrire précisément la topographie, le signal, la diffusion, le rehaussement 
 
 Conclusion :
 Synthèse descriptive et diagnostique à adapter aux images et au contexte clinique.`
-    }
-
+    },
     {
         region: 'Rachis lombaire',
         context: 'Normal',
