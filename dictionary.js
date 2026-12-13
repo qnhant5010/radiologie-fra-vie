@@ -6,8 +6,10 @@ window.RadiologieFeatures = window.RadiologieFeatures || {};
 /** @param {RadiologieApp} app */
 function renderDictionary(app) {
     const query = /** @type {HTMLInputElement} */ (app.getElement('search')).value.toLowerCase();
+    const group = /** @type {HTMLSelectElement} */ (app.getElement('vocabularyGroup')).value;
     const category = /** @type {HTMLSelectElement} */ (app.getElement('category')).value;
     const matchingTerms = app.terms.map((term, index) => ({ term, index })).filter(({ term }) =>
+        term.group === group &&
         (category === 'Tous' || term.category === category) &&
         `${term.french} ${term.vietnamese} ${term.example}`.toLowerCase().includes(query)
     );
@@ -19,12 +21,20 @@ function renderDictionary(app) {
 
 window.RadiologieFeatures.dictionary = {
     init(app) {
+        const groupSelect = /** @type {HTMLSelectElement} */ (app.getElement('vocabularyGroup'));
         const categorySelect = /** @type {HTMLSelectElement} */ (app.getElement('category'));
-        categorySelect.replaceChildren(new Option('Toutes les spécialités', 'Tous'));
-        app.termCategories.forEach(category => categorySelect.add(new Option(category, category)));
+        const refreshCategories = () => {
+            const group = groupSelect.value;
+            const categories = [...new Set(app.terms.filter(term => term.group === group).map(term => term.category))];
+            categorySelect.replaceChildren(new Option('Toutes les catégories', 'Tous'));
+            categories.forEach(category => categorySelect.add(new Option(category, category)));
+            renderDictionary(app);
+        };
 
-        app.getElement('search').addEventListener('input', () => renderDictionary(app));
+        groupSelect.addEventListener('change', refreshCategories);
         categorySelect.addEventListener('change', () => renderDictionary(app));
+        app.getElement('search').addEventListener('input', () => renderDictionary(app));
+        refreshCategories();
         renderDictionary(app);
     },
     render: renderDictionary,
