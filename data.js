@@ -233,6 +233,43 @@ Pas de sténose foraminale significative.`,
     },
     {
         region: 'Rachis lombaire',
+        context: 'Protrusion discale',
+        content: `IRM DU RACHIS LOMBAIRE
+
+INDICATION :
+Lombalgies et fessalgies droites persistantes depuis plusieurs mois résistant au traitement médical.
+
+TECHNIQUE :
+Séquences sagittales T1, sagittales STIR et sagittale 3D T2.
+
+RÉSULTAT :
+La trame osseuse est indemne de lésion focale suspecte sur le volume exploré.
+Raideur du rachis lombaire sur cet examen réalisé en décubitus dorsal.
+Discret rétrolisthésis de L5 sur S1 vraisemblablement en lien avec une lyse isthmique gauche de L5.
+Le canal osseux lombaire est de mensuration normale.
+Le cône terminal est situé à la hauteur de T12, de morphologie et de signal normaux.
+Pas d'anomalie des parties molles périrachidiennes.
+
+À l'étage L4-L5 :
+Le disque est légèrement pincé et déshydraté, siège d'un bombement circonférentiel modéré avec discrète protrusion médiane.
+Les foramens de conjugaison sont libres.
+
+À l'étage L5-S1 :
+Remaniements dégénératifs des plateaux vertébraux inférieur de L5 et supérieur de S1 de type inflammatoire Modic 1.
+Important pincement du disque apparaissant déshydraté et bombé de manière globale, siège d'une protrusion paramédiane gauche effaçant la graisse épidurale antérieure et venant donner un effet de masse sur le sac dural et sur la racine S1 gauche à son émergence du sac dural, qui apparaît légèrement tuméfiée et œdématiée.
+Discret rétrécissement foraminal bilatéral à cet étage sans signe de conflit disco-radiculaire L5.
+
+Absence d'anomalie morphologique ou de signal des autres disques étudiés avec liberté des foramens de conjugaison.
+
+En limite de champ, volumineuses formations kystiques en projection du rein droit : dilatation des voies urinaires ou masse kystique ?
+
+CONCLUSION :
+Discret spondylolisthésis L5-S1 sur très probable lyse isthmique gauche de L5.
+Remaniements dégénératifs disco-vertébraux d'aspect inflammatoire à cet étage avec protrusion paramédiane gauche conflictuelle avec la racine S1 gauche à son émergence du sac dural.
+Nécessité d'une exploration par échographie rénale : masse kystique ou hydronéphrose du rein droit ?`,
+    },
+    {
+        region: 'Rachis lombaire',
         context: 'Hernie discale',
         content: `IRM DU RACHIS LOMBAIRE
 
