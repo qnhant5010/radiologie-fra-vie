@@ -14,6 +14,29 @@ function getData() {
     return context.window.RadiologieData;
 }
 
+function searchDictionary(query) {
+    const context = { window: {} };
+    const source = fs.readFileSync(path.join(root, 'dictionary.js'), 'utf8');
+    vm.runInNewContext(source, context, { filename: 'dictionary.js' });
+
+    const elements = {
+        search: { value: query },
+        vocabularyGroup: { value: 'Spécialisé' },
+        category: { value: 'Tous' },
+        dictionaryList: { innerHTML: '' }
+    };
+    const app = {
+        terms: getData().terms,
+        state: { favorites: [] },
+        getElement(id) {
+            return elements[id];
+        }
+    };
+
+    context.window.RadiologieFeatures.dictionary.render(app);
+    return elements.dictionaryList.innerHTML;
+}
+
 function getSelectValues(id) {
     const selectPattern = new RegExp(
         `<select\\b[^>]*\\bid=["']${id}["'][^>]*>([\\s\\S]*?)<\\/select>`,
@@ -36,6 +59,15 @@ test('all site JavaScript files parse', () => {
         const source = fs.readFileSync(path.join(root, file), 'utf8');
         assert.doesNotThrow(() => new vm.Script(source, { filename: file }), `${file} must parse`);
     }
+});
+
+test('dictionary search ignores case and diacritics in French and Vietnamese queries', () => {
+    const term = getData().terms.find(entry => entry.french === 'Épanchement pleural cloisonné');
+    assert.ok(term, 'expected test vocabulary term');
+
+    assert.ok(searchDictionary(term.french.toUpperCase()).includes(term.french));
+    assert.ok(searchDictionary('EPANCHEMENT PLEURAL').includes(term.french));
+    assert.ok(searchDictionary(term.vietnamese.toUpperCase()).includes(term.french));
 });
 
 test('vocabulary entries have complete fields and selectable groups', () => {
