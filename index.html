@@ -83,7 +83,15 @@
             <input id="search" placeholder="Rechercher un mot ou une expression…">
             <label for="category">Spécialité</label>
             <select id="category"></select>
+            <label for="dictionaryPageSize">Expressions par page</label>
+            <select id="dictionaryPageSize">
+                <option value="5">5</option>
+                <option value="10" selected>10</option>
+                <option value="20">20</option>
+            </select>
+            <div id="dictionaryPaginationTop" class="pagination" role="navigation" aria-label="Pagination supérieure du dictionnaire"></div>
             <div id="dictionaryList" class="list"></div>
+            <div id="dictionaryPaginationBottom" class="pagination" role="navigation" aria-label="Pagination inférieure du dictionnaire"></div>
         </section>
         <section id="reports" class="page">
             <div class="kicker">Bibliothèque de rédaction</div>
