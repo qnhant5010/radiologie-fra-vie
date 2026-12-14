@@ -5,13 +5,15 @@ window.RadiologieFeatures = window.RadiologieFeatures || {};
 
 /** @param {RadiologieApp} app */
 function renderDictionary(app) {
-    const query = /** @type {HTMLInputElement} */ (app.getElement('search')).value.toLowerCase();
+    /** @param {string} text */
+    const normalizeSearchText = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const query = normalizeSearchText(/** @type {HTMLInputElement} */ (app.getElement('search')).value);
     const group = /** @type {HTMLSelectElement} */ (app.getElement('vocabularyGroup')).value;
     const category = /** @type {HTMLSelectElement} */ (app.getElement('category')).value;
     const matchingTerms = app.terms.map((term, index) => ({ term, index })).filter(({ term }) =>
         term.group === group &&
         (category === 'Tous' || term.category === category) &&
-        `${term.french} ${term.vietnamese} ${term.example}`.toLowerCase().includes(query)
+        normalizeSearchText(`${term.french} ${term.vietnamese} ${term.example}`).includes(query)
     );
 
     app.getElement('dictionaryList').innerHTML = matchingTerms.map(({ term, index }) =>
