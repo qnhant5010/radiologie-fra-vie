@@ -361,7 +361,8 @@ Préciser l'évolution des remaniements dégénératifs et le calibre du canal e
 Conclusion :
 Aspect postopératoire en [niveau], avec [absence de récidive herniaire identifiable / anomalie discale à préciser].
 Discret rehaussement épidural pouvant correspondre à une fibrose postopératoire, à confronter aux données cliniques et aux examens antérieurs.`,
-    },
+    },,
+    { category: 'Abdomen', french: 'Cholécystite emphysémateuse perforée', group: 'Spécialisé', vietnamese: 'Viêm túi mật sinh hơi có biến chứng thủng', example: 'Aspect scanographique de cholécystite emphysémateuse perforée.' }
 ];
 
 /** @type {RadiologieData} */
