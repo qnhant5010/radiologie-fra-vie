@@ -30,6 +30,7 @@
 
 ## Validation And Review
 
+- Run `node --test tests/data.test.cjs` after editing JavaScript or data; GitHub Actions runs it on pull requests and before publishing.
 - Check the VS Code Problems view for strict JavaScript errors after editing `data.js` or `types.d.ts`.
 - Open `index.html` directly in a browser and verify the word count, category filter, search, report region/context selections, and relevant favorites/review behavior.
 - Review changes through a pull request before they reach the published site. Do not deploy unreviewed spreadsheet imports.
