@@ -6,7 +6,7 @@ Ouvrez `index.html` dans un navigateur récent (Chrome, Edge, Safari ou Firefox)
 
 ## Fonctions
 
-- Dictionnaire français–vietnamien avec recherche et catégories
+- Dictionnaire français–vietnamien avec recherche, catégories et pagination réglable (5, 10 ou 20 expressions par page)
 - Prononciation française via la synthèse vocale du navigateur (bouton 🔊)
 - Modèles pédagogiques de comptes rendus
 - Favoris et révision

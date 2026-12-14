@@ -14,7 +14,7 @@ function getData() {
     return context.window.RadiologieData;
 }
 
-function searchDictionary(query) {
+function createDictionaryHarness(query = '', terms = getData().terms) {
     const context = { window: {} };
     const source = fs.readFileSync(path.join(root, 'dictionary.js'), 'utf8');
     vm.runInNewContext(source, context, { filename: 'dictionary.js' });
@@ -23,18 +23,26 @@ function searchDictionary(query) {
         search: { value: query },
         vocabularyGroup: { value: 'Spécialisé' },
         category: { value: 'Tous' },
-        dictionaryList: { innerHTML: '' }
+        dictionaryPageSize: { value: '10' },
+        dictionaryList: { innerHTML: '' },
+        dictionaryPaginationTop: { innerHTML: '' },
+        dictionaryPaginationBottom: { innerHTML: '' }
     };
     const app = {
-        terms: getData().terms,
+        terms,
         state: { favorites: [] },
         getElement(id) {
             return elements[id];
         }
     };
 
-    context.window.RadiologieFeatures.dictionary.render(app);
-    return elements.dictionaryList.innerHTML;
+    const dictionary = context.window.RadiologieFeatures.dictionary;
+    dictionary.render(app);
+    return { app, dictionary, elements };
+}
+
+function searchDictionary(query) {
+    return createDictionaryHarness(query).elements.dictionaryList.innerHTML;
 }
 
 function getSelectValues(id) {
@@ -68,6 +76,60 @@ test('dictionary search ignores case and diacritics in French and Vietnamese que
     assert.ok(searchDictionary(term.french.toUpperCase()).includes(term.french));
     assert.ok(searchDictionary('EPANCHEMENT PLEURAL').includes(term.french));
     assert.ok(searchDictionary(term.vietnamese.toUpperCase()).includes(term.french));
+});
+
+test('dictionary pagination shows at most ten entries and resets for new searches', () => {
+    assert.deepEqual(getSelectValues('dictionaryPageSize'), ['5', '10', '20']);
+
+    const terms = Array.from({ length: 23 }, (_, index) => ({
+        category: 'Test',
+        french: `Expression ${index + 1}`,
+        group: 'Spécialisé',
+        vietnamese: `Traduction ${index + 1}`,
+        example: `Exemple ${index + 1}`
+    }));
+    const harness = createDictionaryHarness('', terms);
+    const visibleEntries = () =>
+        (harness.elements.dictionaryList.innerHTML.match(/<article class="entry">/g) || []).length;
+
+    assert.equal(visibleEntries(), 10);
+    assert.match(harness.elements.dictionaryPaginationTop.innerHTML, /Affichage de 1 à 10 sur 23/);
+    assert.equal(harness.elements.dictionaryPaginationTop.innerHTML, harness.elements.dictionaryPaginationBottom.innerHTML);
+    assert.match(harness.elements.dictionaryPaginationTop.innerHTML, /data-action="dictionary-previous" disabled/);
+    assert.doesNotMatch(harness.elements.dictionaryPaginationTop.innerHTML, /data-action="dictionary-next" disabled/);
+
+    harness.dictionary.handleAction('dictionary-next', {}, harness.app);
+    assert.equal(visibleEntries(), 10);
+    assert.match(harness.elements.dictionaryPaginationTop.innerHTML, /Affichage de 11 à 20 sur 23/);
+    assert.equal(harness.elements.dictionaryPaginationTop.innerHTML, harness.elements.dictionaryPaginationBottom.innerHTML);
+    assert.doesNotMatch(harness.elements.dictionaryPaginationTop.innerHTML, /disabled/);
+
+    harness.dictionary.handleAction('dictionary-next', {}, harness.app);
+    assert.equal(visibleEntries(), 3);
+    assert.match(harness.elements.dictionaryPaginationTop.innerHTML, /data-action="dictionary-next" disabled/);
+
+    harness.dictionary.handleAction('dictionary-previous', {}, harness.app);
+    assert.match(harness.elements.dictionaryPaginationTop.innerHTML, /Affichage de 11 à 20 sur 23/);
+
+    harness.elements.dictionaryPageSize.value = '5';
+    harness.dictionary.render(harness.app);
+    assert.equal(visibleEntries(), 5);
+    assert.match(harness.elements.dictionaryPaginationTop.innerHTML, /Affichage de 1 à 5 sur 23/);
+    assert.equal(harness.elements.dictionaryPaginationTop.innerHTML, harness.elements.dictionaryPaginationBottom.innerHTML);
+
+    harness.dictionary.handleAction('dictionary-next', {}, harness.app);
+    assert.equal(visibleEntries(), 5);
+    assert.match(harness.elements.dictionaryPaginationTop.innerHTML, /Affichage de 6 à 10 sur 23/);
+
+    harness.elements.dictionaryPageSize.value = '20';
+    harness.dictionary.render(harness.app);
+    assert.equal(visibleEntries(), 20);
+    assert.match(harness.elements.dictionaryPaginationTop.innerHTML, /Affichage de 1 à 20 sur 23/);
+
+    harness.elements.search.value = 'Expression 2';
+    harness.dictionary.render(harness.app);
+    assert.equal(visibleEntries(), 5);
+    assert.match(harness.elements.dictionaryPaginationTop.innerHTML, /Affichage de 1 à 5 sur 5/);
 });
 
 test('vocabulary entries have complete fields and selectable groups', () => {
