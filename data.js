@@ -60,12 +60,14 @@ Personne ne va jamais faire de RECIST sur une radio thoracique, mais ça existe.
 Et pour les ganglions, c'est un petit axe à plus de 15 millimètres.
 
 Les lésions non mesurables, c'est tout ce qui va être inférieur au centimètre, ou alors tout ce qui est un peu flou, pas de vraie mesure comme l'épanchement, la carcinose leptoméningée.
-C'est dès que vous êtes pas vraiment sûr que vous allez pouvoir remesurer cette lésion, vaut mieux pas la prendre en lésion.`, group: 'Vie professionnelle', vietnamese: `Tổn thương đo lường được: phải có kích thước lớn hơn 10 mm trên CT và lớn hơn 20 mm trên X-quang.
+C'est dès que vous êtes pas vraiment sûr que vous allez pouvoir remesurer cette lésion, vaut mieux pas la prendre en lésion.
+Vous additionnez tous les grands axes et vous comparez par rapport au scanner prétraitement qui est le scanner baseline et par rapport au scanner où la somme des grands axes est le plus bas après notre introduction du traitement donc c'est le Nadir.`, group: 'Vie professionnelle', vietnamese: `Tổn thương đo lường được: phải có kích thước lớn hơn 10 mm trên CT và lớn hơn 20 mm trên X-quang.
 Không ai lại thực hiện RECIST trên phim X-quang ngực, nhưng việc đó vẫn tồn tại.
 Đối với các hạch, đường kính trục ngắn phải lớn hơn 15 mm.
 
 Các tổn thương không đo lường được là những tổn thương có kích thước dưới 1 cm, hoặc những tổn thương hơi không rõ ràng, không có số đo thực sự xác định được, chẳng hạn như tràn dịch hoặc tình trạng gieo rắc ung thư màng mềm.
-Khi bạn không thực sự chắc chắn rằng mình có thể đo lại được tổn thương này, thì tốt hơn hết là không chọn nó làm tổn thương đích.`, example: 'Discussion des critères RECIST : distinction entre lésions mesurables et non mesurables, choix des lésions cibles et mesure des ganglions.' },
+Khi bạn không thực sự chắc chắn rằng mình có thể đo lại được tổn thương này, thì tốt hơn hết là không chọn nó làm tổn thương đích.
+Bạn cộng tất cả các đường kính trục lớn lại, sau đó so sánh với phim CT trước điều trị (CT baseline), đồng thời so sánh với phim CT sau khi bắt đầu điều trị, tại thời điểm mà tổng các đường kính trục lớn đạt giá trị thấp nhất; đó chính là Nadir.`, example: 'Discussion des critères RECIST : distinction entre lésions mesurables et non mesurables, choix des lésions cibles et mesure des ganglions.' },
 ];
 
 /** @type {ReportTemplates} */
