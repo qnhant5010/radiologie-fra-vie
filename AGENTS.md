@@ -30,7 +30,8 @@
 
 ## Validation And Review
 
-- Run `node --test tests/data.test.cjs` after editing JavaScript or data; GitHub Actions runs it on pull requests and before publishing.
+- When appending an object to an array in `data.js` (especially `vocabularyTerms`), ensure the preceding object ends with a comma before inserting the new `{ ... }` object. Keep a trailing comma after the new object when consistent with the surrounding style. Review the boundary between the previous, new, and following entries to prevent `Unexpected token '{'` syntax errors.
+- After every edit, run `node --check data.js` (or an equivalent JavaScript parse check) before running `node --test tests/data.test.cjs`; do not open a PR until both checks pass. GitHub Actions runs the test suite on pull requests and before publishing.
 - Check the VS Code Problems view for strict JavaScript errors after editing `data.js` or `types.d.ts`.
 - Open `index.html` directly in a browser and verify the word count, category filter, search, report region/context selections, and relevant favorites/review behavior.
 - Review changes through a pull request before they reach the published site. Do not deploy unreviewed spreadsheet imports.
