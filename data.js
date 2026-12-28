@@ -76,6 +76,7 @@ Các tổn thương không đo lường được là những tổn thương có 
 Khi bạn không thực sự chắc chắn rằng mình có thể đo lại được tổn thương này, thì tốt hơn hết là không chọn nó làm tổn thương đích.
 Bạn cộng tất cả các đường kính trục lớn lại, sau đó so sánh với phim CT trước điều trị (CT baseline), đồng thời so sánh với phim CT sau khi bắt đầu điều trị, tại thời điểm mà tổng các đường kính trục lớn đạt giá trị thấp nhất; đó chính là Nadir.
 Đừng ngần ngại mở lại hồ sơ Easily để cố gắng xác định thời điểm bắt đầu hóa trị và thời điểm thực hiện phim CT baseline.`, example: 'Discussion des critères RECIST : distinction entre lésions mesurables et non mesurables, choix des lésions cibles et mesure des ganglions.' },
+    { category: 'Communication au quotidien', group: 'Vie quotidienne', french: "Il est en panne jusqu'à 16 h.", vietnamese: "Thiết bị đó bị hỏng cho đến 16 giờ.", example: "Le scanner est en panne jusqu'à 16 h." },
 ];
 
 /** @type {ReportTemplates} */
