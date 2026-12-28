@@ -77,6 +77,7 @@ Khi bạn không thực sự chắc chắn rằng mình có thể đo lại đư
 Bạn cộng tất cả các đường kính trục lớn lại, sau đó so sánh với phim CT trước điều trị (CT baseline), đồng thời so sánh với phim CT sau khi bắt đầu điều trị, tại thời điểm mà tổng các đường kính trục lớn đạt giá trị thấp nhất; đó chính là Nadir.
 Đừng ngần ngại mở lại hồ sơ Easily để cố gắng xác định thời điểm bắt đầu hóa trị và thời điểm thực hiện phim CT baseline.`, example: 'Discussion des critères RECIST : distinction entre lésions mesurables et non mesurables, choix des lésions cibles et mesure des ganglions.' },
     { category: 'Communication au quotidien', group: 'Vie quotidienne', french: "Il est en panne jusqu'à 16 h.", vietnamese: "Thiết bị đó bị hỏng cho đến 16 giờ.", example: "Le scanner est en panne jusqu'à 16 h." },
+    { category: 'Communication médicale', group: 'Vie professionnelle', french: "Personne va lui en parler, mais allez en parler à Sébastien.\nParce que le problème des semestres d'avant, c'est que tout le monde subit un peu en off, tout le monde se plaint mais il entend juste des bruits de couloirs.", vietnamese: "Không ai định nói chuyện này với ông ấy, nhưng anh/chị hãy trao đổi với Sébastien. Vấn đề của các học kỳ trước là mọi người đều âm thầm chịu đựng; ai cũng phàn nàn, nhưng ông ấy chỉ nghe được những lời đồn đại ngoài hành lang.", example: "Dialogue professionnel sur les retours des semestres précédents et la nécessité d'en parler directement à Sébastien." },
 ];
 
 /** @type {ReportTemplates} */
